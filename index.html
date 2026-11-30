@@ -952,7 +952,6 @@ a.card:hover,.proj:hover{background:rgba(255,255,255,.035);border-color:rgba(199
             <a href="https://kick.com/theandreuspr" target="_blank" rel="noopener" class="card friend"><img src="assets/avatars/andreus.png" alt=""><h3>TheAndreusPR</h3></a>
             <a href="https://www.twitch.tv/juliokingdom21" target="_blank" rel="noopener" class="card friend"><img src="assets/avatars/julio.png" alt=""><h3>Juliokingdom21</h3></a>
             <a href="https://www.twitch.tv/elmarcoplays" target="_blank" rel="noopener" class="card friend"><img src="assets/avatars/marco.png" alt=""><h3>Elmarcoplays</h3></a>
-            <a href="https://kick.com/daantix" target="_blank" rel="noopener" class="card friend"><img src="assets/avatars/DANTIX.png" alt=""><h3>Daantix</h3></a>
             <a href="https://www.twitch.tv/emcant" target="_blank" rel="noopener" class="card friend"><img src="assets/avatars/emcant.png" alt=""><h3>Emcant</h3></a>
             <a href="https://www.twitch.tv/bandejitaapaisaa" target="_blank" rel="noopener" class="card friend"><img src="assets/avatars/bandejita.png" alt=""><h3>BandejitaaPaisaa</h3></a>
             <a href="https://www.twitch.tv/raul_casual7" target="_blank" rel="noopener" class="card friend"><img src="assets/avatars/raul.png" alt=""><h3>Raulcasual</h3></a>
@@ -1756,6 +1755,28 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})
 document.addEventListener('viewchange',function(){set(false)});
 addEventListener('resize',function(){if(innerWidth>860)set(false)});
 })();
+</script>
+<!-- XMAS -->
+<style>
+#xmas-lights{position:fixed;top:0;left:0;right:0;height:26px;z-index:9998;pointer-events:none;display:flex;justify-content:space-around;overflow:hidden}
+#xmas-lights i{width:9px;height:13px;border-radius:50%;margin-top:6px;position:relative;animation:xl 1.6s infinite alternate}
+#xmas-lights i::before{content:"";position:absolute;left:3px;top:-6px;width:3px;height:6px;background:#222}
+#xmas-lights i:nth-child(4n+1){background:#e03b3b;box-shadow:0 0 10px #e03b3b}
+#xmas-lights i:nth-child(4n+2){background:#3bd36b;box-shadow:0 0 10px #3bd36b;animation-delay:.3s}
+#xmas-lights i:nth-child(4n+3){background:#f5c542;box-shadow:0 0 10px #f5c542;animation-delay:.6s}
+#xmas-lights i:nth-child(4n){background:#4aa8ff;box-shadow:0 0 10px #4aa8ff;animation-delay:.9s}
+@keyframes xl{from{opacity:.35}to{opacity:1}}
+#xmas-snow{position:fixed;inset:0;z-index:9997;pointer-events:none;overflow:hidden}
+#xmas-snow b{position:absolute;top:-10px;color:#fff;opacity:.8;font-weight:400;animation:xs linear infinite}
+@keyframes xs{to{transform:translateY(105vh) translateX(40px)}}
+@media (prefers-reduced-motion:reduce){#xmas-snow{display:none}#xmas-lights i{animation:none}}
+</style>
+<div id="xmas-lights"></div><div id="xmas-snow"></div>
+<script>
+(function(){var l=document.getElementById('xmas-lights'),s=document.getElementById('xmas-snow'),i;
+for(i=0;i<40;i++)l.appendChild(document.createElement('i'));
+for(i=0;i<35;i++){var b=document.createElement('b');b.textContent=i%3?'•':'❄';
+b.style.cssText='left:'+Math.random()*100+'%;font-size:'+(8+Math.random()*12)+'px;animation-duration:'+(8+Math.random()*10)+'s;animation-delay:-'+Math.random()*15+'s';s.appendChild(b)}})();
 </script>
 </body>
 </html>
