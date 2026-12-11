@@ -10,7 +10,7 @@ e = lambda v: html.escape(v, quote=True)
 def page(n, title=None):
     d = DD[n]; t = title or d['t']; url = SITE + ('/' if n == 'inicio' else '/%s/' % n)
     h = src
-    og = SITE + '/assets/banners/og/%s.png?v=3' % n
+    og = SITE + '/assets/banners/og/%s.png?v=4' % n
     subs = [
       (r'(<meta property="og:image" content=").*?(">)', og),
       (r'(<meta property="og:image:secure_url" content=").*?(">)', og),

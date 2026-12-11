@@ -13,8 +13,8 @@
 <meta property="og:title" content="Zansumi | Creador de contenido">
 <meta property="og:description" content="Creador de contenido | Desarrollo eventos en Minecraft, hago streams, videos y busco siempre mejorar..">
 <meta property="og:url" content="https://zansumi.github.io/">
-<meta property="og:image" content="https://zansumi.github.io/assets/banners/og/inicio.png?v=3">
-<meta property="og:image:secure_url" content="https://zansumi.github.io/assets/banners/og/inicio.png?v=3">
+<meta property="og:image" content="https://zansumi.github.io/assets/banners/og/inicio.png?v=4">
+<meta property="og:image:secure_url" content="https://zansumi.github.io/assets/banners/og/inicio.png?v=4">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -22,10 +22,10 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Zansumi | Creador de contenido">
 <meta name="twitter:description" content="Creador de contenido | Desarrollo eventos en Minecraft, hago streams, videos y busco siempre mejorar..">
-<meta name="twitter:image" content="https://zansumi.github.io/assets/banners/og/inicio.png?v=3">
+<meta name="twitter:image" content="https://zansumi.github.io/assets/banners/og/inicio.png?v=4">
 <meta name="twitter:image:alt" content="Banner de Zansumi">
 <meta name="twitter:site" content="@zansum1">
-<link rel="icon" type="image/png" href="assets/avatars/logonwevo2.webp">
+<link rel="icon" type="image/webp" href="assets/avatars/logo-zansumi.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
@@ -157,6 +157,8 @@ html{scrollbar-color:var(--xp) var(--bg);scrollbar-width:thin}
 .ab-top p{font-size:clamp(1.1rem,2vw,1.4rem);line-height:1.5;margin-top:18px;max-width:46ch}
 .ab-cols{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(260px,1fr);gap:clamp(32px,5vw,72px);align-items:start}
 .ab-text p{max-width:62ch;margin:0 0 20px;font-size:1.05rem;line-height:1.7;color:#d8d8d8}
+.lg{height:1.25em;width:auto;vertical-align:-.28em;margin:0 .3em 0 .15em;display:inline-block}.btn .lg{margin:0 .5em 0 0}
+.aff{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:28px}.aff>span{color:var(--mu);font-size:.9rem;margin-right:2px}.aff a{display:flex;align-items:center;gap:10px;padding:8px 16px 8px 10px;border:1px solid var(--ln);border-radius:999px;text-decoration:none;font-weight:600;font-size:.95rem;background:rgba(16,16,18,.72);transition:border-color .2s,box-shadow .2s}.aff a:hover{border-color:var(--xp);box-shadow:0 0 0 1px var(--xp),0 0 20px rgba(224,30,43,.22)}.aff img{width:26px;height:26px;object-fit:contain}.aff i{font-style:normal;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--xp);font:800 .8rem var(--d);color:#fff}.aff small{font-weight:400;color:var(--mu)}.pj small img.lg,.pj h3 img.lg{width:auto;height:1.25em;max-width:none;object-fit:contain}.pj:hover small img.lg,.pj:hover h3 img.lg{transform:none}.lgb{display:block;height:52px;width:auto;margin-bottom:12px}
 .ab-text p a,.tl2 p a{color:var(--xp);text-decoration:underline;text-underline-offset:3px;font-weight:600}
 .ab-facts{padding:6px 24px;border-radius:14px;position:sticky;top:88px}
 .ab-facts div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--ln);font-size:.95rem}
@@ -176,45 +178,46 @@ a.ab-do-l:hover{border-color:var(--xp)!important}
 </style>
 </head>
 <body class="lock">
-<div id="gate" role="button" tabindex="0" aria-label="Entrar"><img src="assets/avatars/logonwevo2.webp" alt=""><span>click para entrar</span></div>
+<div id="gate" role="button" tabindex="0" aria-label="Entrar"><img src="assets/avatars/logo-zansumi.webp" alt=""><span>click para entrar</span></div>
 <div class="stage" aria-hidden="true"><video id="bgv" muted loop playsinline preload="auto"></video></div>
 <div id="trans" aria-hidden="true"></div>
 <div class="nf" id="nf" hidden>Esa página no existe. Te dejé en el inicio.</div>
 <header><div class="w">
-<a class="logo" href="/" data-go="inicio"><img src="assets/avatars/logonwevo2.webp" alt="">Zansumi</a>
+<a class="logo" href="/" data-go="inicio"><img src="assets/avatars/logo-zansumi.webp" alt="">Zansumi</a>
 <nav id="nav"><a href="/" data-go="inicio">Inicio</a><a href="/sobre-mi/" data-go="sobre-mi">Sobre mí</a><a href="/proyectos/" data-go="proyectos">Proyectos</a><a href="/contenido/" data-go="contenido">Contenido</a><a href="/setup/" data-go="setup">Setup</a><a href="/contacto/" data-go="contacto">Contacto</a></nav>
 <a class="btn p" href="/contacto/" data-go="contacto">Trabajemos</a>
 <button class="btn" id="menu" aria-expanded="false" aria-controls="nav">Menú</button>
 </div></header>
 <main>
 <section class="hero" id="inicio" data-pg="inicio"><div class="w">
-<img class="hero-av" src="assets/avatars/logonwevo2.webp" alt="">
+<img class="hero-av" src="assets/avatars/logo-zansumi.webp" alt="">
 <h1>Zansumi</h1>
-<p class="lead">Creador de contenido y desarrollador de servidores y eventos de Minecraft. Fundador de Team LMC y LMC Studios.</p>
+<p class="lead">Creador de contenido y desarrollador de servidores y eventos de Minecraft. Fundador de <img class="lg" src="assets/avatars/lg-team-lmc.webp" alt="">Team LMC y <img class="lg" src="assets/avatars/lg-lmc-studios.webp" alt="">LMC Studios.</p>
 <div class="row"><a class="btn p" href="/proyectos/" data-go="proyectos">Ver proyectos</a><a class="btn" href="/contenido/" data-go="contenido">Ver streams</a></div>
+<div class="aff"><span>Afiliado a</span><a href="https://nopi.ng/zansumi" target="_blank" rel="noopener"><i>N</i>NoPing <small>Sponsor</small></a><a href="https://www.twitch.tv/zansumi" target="_blank" rel="noopener"><img src="assets/avatars/twicht%20logo.png" alt="">Twitch</a></div>
 <div class="soc" id="soc"></div>
 <div class="stats"><div><b>1.2K+</b><span>en YouTube</span></div><div><b>490+</b><span>en Twitch</span></div><div><b>140+</b><span>en Kick</span></div></div>
 <h3 style="margin-top:72px">Mis amigos</h3><p class="mu" style="margin-top:6px">Creadores que sigo y recomiendo.</p>
 <div class="fgrid" id="fr"></div>
 </div></section>
 <section id="historia" data-pg="sobre-mi" hidden><div class="w">
-<div class="ab-top"><img class="ab-av" src="assets/avatars/logonwevo2.webp" alt="Zansumi"><div><h2>Sobre mí</h2><p>Soy Zansumi, creador de contenido de México. Hago directos, videos y eventos de Minecraft, desarrollo servidores y armo páginas web.</p></div></div>
+<div class="ab-top"><img class="ab-av" src="assets/avatars/logo-zansumi.webp" alt="Zansumi"><div><h2>Sobre mí</h2><p>Soy Zansumi, creador de contenido de México. Hago directos, videos y eventos de Minecraft, desarrollo servidores y armo páginas web.</p></div></div>
 <div class="ab-cols">
 <div class="ab-text">
 <p>Hago directos en Twitch y Kick, subo videos a YouTube y clips a TikTok. Mi contenido es sobre todo de Minecraft, con SkyWars, BedWars, eventos y colaboraciones, y también juego VALORANT y Fortnite.</p>
 <p>En diciembre de 2026 creé <a href="https://www.youtube.com/@ZansumiVods" target="_blank" rel="noopener">@ZansumiVods</a>, mi canal secundario de YouTube donde subo los VODs de mis directos de Twitch, para que puedas verlos cuando quieras, no se borren y salgan momentos únicos.</p>
 <p>Empecé en 2020 con un video grabado desde el celular. Hoy llevo casi 7 años en YouTube y 4 haciendo directos en Twitch. Nadie me enseñó: aprendí todo por mi cuenta, video a video, con el equipo que tenía en cada momento. En 2021 era una laptop con Celeron corriendo Minecraft 1.8; en 2024 llegó mi primera PC Ryzen y con ella los directos de Valorant y más juegos.</p>
 <p>Con el tiempo el canal dejó de ser solo jugar. Ahora configuro servidores con plugins y mods, diseño eventos para comunidades y hago páginas web con los colores, el logo y las secciones de quien me las pide.</p>
-<p>En septiembre de 2024 fundé Team LMC, un equipo de semi esports hecho por creadores de contenido, para creadores de contenido, con la idea de que crecer juntos es la mejor forma de crecer. En noviembre de 2025 fundé LMC Studios, el estudio desde el que armo los eventos y servidores de Minecraft.</p>
+<p>En septiembre de 2024 fundé <img class="lg" src="assets/avatars/lg-team-lmc.webp" alt="">Team LMC, un equipo de semi esports hecho por creadores de contenido, para creadores de contenido, con la idea de que crecer juntos es la mejor forma de crecer. En noviembre de 2025 fundé <img class="lg" src="assets/avatars/lg-lmc-studios.webp" alt="">LMC Studios, el estudio desde el que armo los eventos y servidores de Minecraft.</p>
 <p>Lo que sigue es hacer crecer el estudio y la comunidad, y seguir mejorando con cada video y cada directo.</p>
 </div>
-<aside class="ab-facts"><div><span>Soy de</span><b>México</b></div><div><span>En YouTube</span><b>Desde 2020</b></div><div><span>En Twitch</span><b>4 años</b></div><div><span>Juego principal</span><b>Minecraft</b></div><div><span>Fundador de</span><b>Team LMC y LMC Studios</b></div><div><span>Patrocina</span><b>NoPing</b></div></aside>
+<aside class="ab-facts"><div><span>Soy de</span><b>México</b></div><div><span>En YouTube</span><b>Desde 2020</b></div><div><span>En Twitch</span><b>4 años</b></div><div><span>Juego principal</span><b>Minecraft</b></div><div><span>Fundador de</span><b><img class="lg" src="assets/avatars/lg-team-lmc.webp" alt="">Team LMC y <img class="lg" src="assets/avatars/lg-lmc-studios.webp" alt="">LMC Studios</b></div><div><span>Patrocina</span><b>NoPing</b></div></aside>
 </div>
 <h2 class="ab-h">Qué hago</h2>
 <div class="ab-do">
 <div class="card"><h3>Streams y videos</h3><p>Directos en Twitch y Kick, videos en YouTube y clips en TikTok. Minecraft sobre todo, además de VALORANT y Fortnite.</p></div>
 <div class="card"><h3>Servidores de Minecraft</h3><p>Configuración de servidores con plugins y mods, a la medida de cada comunidad.</p></div>
-<div class="card"><h3>Eventos</h3><p>Diseño y organización de eventos para comunidades, desde LMC Studios.</p></div>
+<div class="card"><h3>Eventos</h3><p>Diseño y organización de eventos para comunidades, desde <img class="lg" src="assets/avatars/lg-lmc-studios.webp" alt="">LMC Studios.</p></div>
 <div class="card"><h3>Páginas web</h3><p>Portafolios y sitios con tus colores, logo y secciones. Se ven bien en celular y PC, desde $7 USD.</p></div>
 </div>
 <h2 class="ab-h">Mi historia</h2>
@@ -222,31 +225,31 @@ a.ab-do-l:hover{border-color:var(--xp)!important}
 <li><b>2020</b><div><h3>Mi primer video</h3><p>Lo grabé desde el celular y lo subí a YouTube. Ahí empezó todo.</p></div></li>
 <li><b>2021</b><div><h3>Laptop con Celeron</h3><p>Seguí creando con una laptop Celeron y Minecraft 1.8, con lo que tenía.</p></div></li>
 <li><b>2024</b><div><h3>Mi primera PC Ryzen</h3><p>Con ella llegaron los directos de Valorant y de más juegos.</p></div></li>
-<li><b>Sep 2024</b><div><h3>Fundo Team LMC</h3><p>Un equipo de semi esports creado por creadores de contenido, para creadores de contenido.</p></div></li>
-<li><b>Nov 2025</b><div><h3>Fundo LMC Studios</h3><p>El estudio desde el que armo eventos y servidores de Minecraft.</p></div></li>
+<li><b>Sep 2024</b><div><h3><img class="lg" src="assets/avatars/lg-team-lmc.webp" alt="">Fundo Team LMC</h3><p>Un equipo de semi esports creado por creadores de contenido, para creadores de contenido.</p></div></li>
+<li><b>Nov 2025</b><div><h3><img class="lg" src="assets/avatars/lg-lmc-studios.webp" alt="">Fundo LMC Studios</h3><p>El estudio desde el que armo eventos y servidores de Minecraft.</p></div></li>
 <li><b>Nov 2026</b><div><h3>NoPing patrocina el canal</h3><p>Mejor ping y más FPS para mis directos.</p></div></li>
 <li><b>Dic 2026</b><div><h3>Nace mi canal de VODs</h3><p>Creo <a href="https://www.youtube.com/@ZansumiVods" target="_blank" rel="noopener">@ZansumiVods</a> para guardar mis directos de Twitch y que no se borren.</p></div></li>
 </ol>
 <h2 class="ab-h">Lo último en el canal</h2>
 <div class="spec">
-<div><span>Nov 2026</span><b>¿Sigue siendo divertido SkyWars? Ep. 6.7</b></div>
-<div><span>Jul 2026</span><b>Sobreviví a los Blossom Games en Minecraft</b></div>
-<div><span>Jul 2026</span><b>Así comienza un stream, desde cero</b></div>
-<div><span>May 2026</span><b>Guerra de Camas | BedWars</b></div>
 <div><span>Feb 2026</span><b>Squid Games con amigos</b></div>
+<div><span>May 2026</span><b>Guerra de Camas | BedWars</b></div>
+<div><span>Jul 2026</span><b>Así comienza un stream, desde cero</b></div>
+<div><span>Jul 2026</span><b>Sobreviví a los Blossom Games en Minecraft</b></div>
+<div><span>Nov 2026</span><b>¿Sigue siendo divertido SkyWars? Ep. 6.7</b></div>
 </div>
 <h2 class="ab-h">Mis proyectos</h2>
 <div class="ab-do">
-<a class="card ab-do-l" href="https://team-lmc-oficial.github.io/" target="_blank" rel="noopener"><small>Fundador</small><h3>Team LMC</h3><p>Equipo de semi esports y comunidad de creadores de contenido.</p></a>
-<a class="card ab-do-l" href="https://lmcstudios.art" target="_blank" rel="noopener"><small>Fundador</small><h3>LMC Studios</h3><p>Estudio de Minecraft: eventos, servidores, plugins y mods.</p></a>
+<a class="card ab-do-l" href="https://team-lmc.github.io/" target="_blank" rel="noopener"><img class="lgb" src="assets/avatars/lg-team-lmc.webp" alt=""><small>Fundador</small><h3>Team LMC</h3><p>Equipo de semi esports y comunidad de creadores de contenido.</p></a>
+<a class="card ab-do-l" href="https://lmcstudios.art" target="_blank" rel="noopener"><img class="lgb" src="assets/avatars/lg-lmc-studios.webp" alt=""><small>Fundador</small><h3>LMC Studios</h3><p>Estudio de Minecraft: eventos, servidores, plugins y mods.</p></a>
 </div>
 <a class="sp" href="https://nopi.ng/zansumi" target="_blank" rel="noopener"><video src="assets/nping.webm#t=0.1" muted loop playsinline preload="metadata"></video><div><small class="mu">Sponsor del canal</small><h3>NoPing</h3><span class="mu">Mejor ping y más FPS en Valorant, Minecraft y Fortnite.</span></div></a>
 <div class="ab-cta"><strong>¿Hacemos algo juntos?</strong><div class="row"><a class="btn p" href="/contacto/" data-go="contacto">Trabajemos</a><a class="btn" href="/proyectos/" data-go="proyectos">Ver proyectos</a></div></div>
 </div></section>
 <section id="proyectos" data-pg="proyectos" hidden><div class="w">
-<div class="sh"><h2>Minecraft</h2><p class="mu">Servidores y eventos hechos con LMC Studios. Toca uno para verlo aquí mismo.</p></div>
+<div class="sh"><h2>Minecraft</h2><p class="mu">Servidores y eventos hechos con <img class="lg" src="assets/avatars/lg-lmc-studios.webp" alt="">LMC Studios. Toca uno para verlo aquí mismo.</p></div>
 <div class="grid" id="pj"></div>
-<div class="offer"><div><strong>¿Quieres un evento o servidor?</strong><p class="mu">Eventos a medida, configuración, plugins y mods para tu comunidad.</p></div><a class="btn p" href="https://lmcstudios.art" target="_blank" rel="noopener">Ir a LMC Studios</a></div>
+<div class="offer"><div><strong>¿Quieres un evento o servidor?</strong><p class="mu">Eventos a medida, configuración, plugins y mods para tu comunidad.</p></div><a class="btn p" href="https://lmcstudios.art" target="_blank" rel="noopener"><img class="lg" src="assets/avatars/lg-lmc-studios.webp" alt="">Ir a LMC Studios</a></div>
 </div></section>
 <section id="webs" data-pg="proyectos" hidden><div class="w">
 <div class="sh"><h2>Webs</h2><p class="mu">Páginas a medida, publicadas gratis en GitHub Pages.</p></div>
@@ -295,14 +298,15 @@ a.ab-do-l:hover{border-color:var(--xp)!important}
 const $=q=>document.querySelector(q),A="assets/avatars/";
 const SOC=[["X","https://x.com/zansum1","x.png"],["YouTube","https://www.youtube.com/@Zansumii/videos","logo%20yt.png"],["Twitch","https://www.twitch.tv/zansumi","twicht%20logo.png"],["Kick","https://kick.com/zansumi","kick.png"],["TikTok","https://www.tiktok.com/@zansum1","tiktok%20logo.png"],["Instagram","https://www.instagram.com/zansum1","instagram-logo-png_seeklogo-306452.png"],["Steam","https://steamcommunity.com/id/Zansumi/","steam.png"],["Discord","https://discord.gg/WaYUTm4CG3","discord.png"]];
 const PJ=[["lmc-project","LMC Project","logo.png"],["deadlands-smp","DeadLands SMP","COMISION_ANDREUS_WASA.webp"],["exodo-smp","EXODO SMP","pj-exodo-smp.webp"],["team-lmcraft-roleplay","Team LMCraft Roleplay","pj-team-lmcraft.webp"],["hardcore-of-elite","Hardcore Of Elite","logo2he.png"],["zanfirxz","ZanFirxz Network","pj-zanfirxz.webp"],["sumixcraft","SumixCraft","pj-sumixcraft.webp"],["oshanzumi","OshanZumi","pj-oshanzumi.webp"],["skyblock-de-los-panas","Skyblock de los Panas","image-removebg-preview_4.png"],["zoulcraft","ZoulCraft","zoulcraft.gif"],["destruye-el-nexus","Destruye el Nexus","pj-destruye-nexus.webp"],["lmc-battles","LMC Battles","buildbate.webp"],["pedsafio","PEDSAFIO","pj-pedsafio.webp"]];
-const SITES=[["Mira","Launcher y eventos","https://mira.carbonzdev.me/"],["Kafuvevo","Portafolio","https://zansumi.github.io/kafuvevo/"],["LMC Studios","Estudio de Minecraft","https://zansumi.github.io/LMC-STUDIOS/"],["Team LMC","Equipo y comunidad","https://team-lmc-oficial.github.io/"],["RelamLOL","Diseño para Minecraft","https://zansumi.github.io/RelamLOL/"],["Bandejita Paisa","Portafolio de arte","https://zansumi.github.io/Bandejita/"]];
+const LG={"LMC Studios":"lg-lmc-studios.webp","Team LMC":"lg-team-lmc.webp"};
+const SITES=[["Mira Productions","Mods de Minecraft Java","https://zansumi.github.io/Mira-Productions/"],["Kafuvevo","Portafolio","https://zansumi.github.io/kafuvevo/"],["LMC Studios","Estudio de Minecraft","https://zansumi.github.io/LMC-STUDIOS/"],["Team LMC","Equipo y comunidad","https://team-lmc.github.io/"],["RelamLOL","Diseño para Minecraft","https://zansumi.github.io/RelamLOL/"],["Bandejita Paisa","Portafolio de arte","https://zansumi.github.io/Bandejita/"]];
 const VIDS=[["tw","https://player.twitch.tv/?channel=zansumi&parent="+location.hostname+"&autoplay=false&muted=true"],["kk","https://player.kick.com/zansumi?autoplay=false&muted=true"],["O4l7C0om7Qs"],["fnF8nFIpHXc"],["aA1dox_ek_U"]];
 const FR=[["zFrixz","https://guns.lol/zfrixz","zfrixz.png"],["IwanHX","https://www.twitch.tv/iwanhx","iwan.webp"],["TheAndreusPR","https://kick.com/theandreuspr","andreus.png"],["Juliokingdom21","https://www.twitch.tv/juliokingdom21","julio.png"],["Elmarcoplays","https://www.twitch.tv/elmarcoplays","marco.png"],["Emcant","https://www.twitch.tv/emcant","emcant.png"],["BandejitaaPaisaa","https://www.twitch.tv/bandejitaapaisaa","bandejita.png"],["Raulcasual","https://www.twitch.tv/raul_casual7","raul.webp"],["Patyjeje","https://www.instagram.com/sxnz.paat/","paty.png"],["SenarioYT","https://www.youtube.com/@thesenarioyt","senario.png"]];
 const SPEC=[["Procesador","AMD Ryzen 5 4600G","https://www.mercadolibre.com.mx/amd-ryzen-5-4600g-6-core-12-thread-processor/p/MLM2093441754"],["Gráfica","Radeon RX 580 8 GB","https://www.amazon.com.mx/dp/B0BP7CX8DR"],["Placa","ASUS Prime A520M-K","https://listado.mercadolibre.com.mx/asus-prime-a520m-k"],["RAM","24 GB DDR4 3200 MHz",""],["Almacenamiento","Team Group GX2 500 GB","https://www.amazon.com.mx/dp/B08K3NP2LK"],["Monitor","XUNDEFINED 24\" 180 Hz",""],["Monitor 2","QTouch 24\" 60 Hz","https://www.amazon.com.mx/dp/B0CR6NCKVQ"],["Mouse","Razer DeathAdder Essential",""],["Teclado","TERPORT 60%",""],["Micrófono","BM-800","https://www.amazon.com.mx/dp/B0BJVDRSSZ"]];
 const ext=' target="_blank" rel="noopener"';
 $("#soc").innerHTML=SOC.map(([n,u,i])=>`<a href="${u}"${ext} aria-label="${n}" title="${n}"><img src="${A+i}" alt="" loading="lazy"></a>`).join("");
-$("#pj").innerHTML=PJ.map(([s,n,i])=>`<button class="pj" data-u="https://lmcstudios.art/proyecto/${s}" data-n="${n}"><div class="im"><img src="${A+i}" alt="" loading="lazy"></div><h3>${n}</h3><small>LMC Studios</small></button>`).join("");
-$("#sites").innerHTML=SITES.map(([n,d,u])=>`<button class="pj site" data-u="${u}" data-n="${n}"><div class="fr"><iframe data-src="${u}" tabindex="-1" loading="lazy" title=""></iframe></div><h3>${n}</h3><small>${d}</small></button>`).join("");
+$("#pj").innerHTML=PJ.map(([s,n,i])=>`<button class="pj" data-u="https://lmcstudios.art/proyecto/${s}" data-n="${n}"><div class="im"><img src="${A+i}" alt="" loading="lazy"></div><h3>${n}</h3><small><img class="lg" src="${A}lg-lmc-studios.webp" alt="">LMC Studios</small></button>`).join("");
+$("#sites").innerHTML=SITES.map(([n,d,u])=>`<button class="pj site" data-u="${u}" data-n="${n}"><div class="fr"><iframe data-src="${u}" tabindex="-1" loading="lazy" title=""></iframe></div><h3>${LG[n]?`<img class="lg" src="${A+LG[n]}" alt="">`:""}${n}</h3><small>${d}</small></button>`).join("");
 $("#vids").innerHTML=VIDS.map(([a,b])=>`<div class="vid">${b?`<iframe data-src="${b}" allowfullscreen title="Directo"></iframe>`:`<button data-yt="${a}" aria-label="Reproducir video" style="background-image:url(https://i.ytimg.com/vi/${a}/hqdefault.jpg)"></button>`}</div>`).join("");
 $("#fr").innerHTML=FR.map(([n,u,i])=>`<a href="${u}"${ext}><img src="${A+i}" alt="" loading="lazy"><span>${n}</span></a>`).join("");
 $("#spec").innerHTML=SPEC.map(([k,v,u])=>u?`<a href="${u}"${ext}><span>${k}</span><b>${v}</b></a>`:`<div><span>${k}</span><b>${v}</b></div>`).join("");
