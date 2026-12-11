@@ -1,9 +1,4 @@
 #!/usr/bin/env python3
-"""Genera una pagina real por seccion (/proyectos/index.html, etc.) y 404.html
-a partir de index.html. Cada pagina lleva su propio titulo y descripcion
-(Discord, X, WhatsApp... leen esas etiquetas sin ejecutar JavaScript).
-Uso: python3 build_pages.py   (ejecutalo despues de editar index.html)
-Titulos y descripciones se editan en index.html, en el objeto DD."""
 import json, re, pathlib, html
 
 root = pathlib.Path(__file__).parent
@@ -41,8 +36,6 @@ for n in DD:
     out = root / n / 'index.html'
     out.parent.mkdir(exist_ok=True)
     out.write_text(page(n), encoding='utf-8')
-
-# 404.html: GitHub Pages lo sirve para cualquier ruta inexistente; la web muestra su panel 404
 h404 = page('inicio', '404 | Zansumi').replace('<base href="/">', '<base href="/">\n<meta name="robots" content="noindex">')
 (root / '404.html').write_text(h404, encoding='utf-8')
 print('listo:', ', '.join(n for n in DD if n != 'inicio'), '+ 404.html')

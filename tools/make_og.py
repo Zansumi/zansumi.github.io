@@ -1,11 +1,4 @@
 #!/usr/bin/env python3
-"""Genera las imagenes de vista previa (Discord, X, WhatsApp...) de cada seccion.
-Toma assets/banners/baner2.png, lo recorta a 1200x630 sin deformar y le pone el
-nombre de la seccion en grande, la direccion debajo y un detalle en rojo.
-Salida: assets/banners/og/<seccion>.png  (inicio.png, proyectos.png, ...)
-Los nombres salen del campo "n" del objeto DD en index.html.
-Uso (desde la carpeta del sitio): python3 tools/make_og.py   y luego   python3 build_pages.py
-Necesita Pillow:  pip install pillow"""
 import json, re, pathlib
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
@@ -47,7 +40,6 @@ def base():
     ch = round(b.width * H / W)                  # recorte 1200:630 a todo el ancho
     top = (b.height - ch) // 2
     b = b.crop((0, top, b.width, top + ch)).resize((W, H), Image.LANCZOS)
-    # un poco mas oscuro al centro para que el texto se lea limpio
     shade = Image.new('RGBA', (W, H), (0, 0, 0, 0))
     ImageDraw.Draw(shade).ellipse((150, 120, W - 150, H - 120), fill=(0, 0, 0, 150))
     shade = shade.filter(ImageFilter.GaussianBlur(70))
