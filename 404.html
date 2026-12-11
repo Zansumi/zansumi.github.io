@@ -106,7 +106,7 @@ nav{display:flex;gap:22px;margin-left:auto}nav a{text-decoration:none;color:var(
 .ct{display:grid;grid-template-columns:1fr 1.2fr;gap:64px}
 form{display:grid;gap:4px}input,textarea{width:100%;background:none;border:0;border-bottom:1px solid var(--ln);padding:16px 0;color:var(--tx);font:inherit;resize:vertical}
 input:focus,textarea:focus{outline:0;border-color:var(--xp)}form .btn{margin-top:24px;justify-self:start}
-.sp{display:flex;gap:20px;align-items:center;padding:20px;border:1px solid var(--ln);border-radius:14px;text-decoration:none;margin-top:40px}.sp video{width:120px;border-radius:8px}
+.sp{display:flex;gap:20px;align-items:center;padding:20px;border:1px solid var(--ln);border-radius:14px;text-decoration:none;margin-top:40px}.sp video{width:120px;border-radius:8px}.sp+.sp{margin-top:16px}.sp .sp-ic{width:120px;height:68px;object-fit:contain;flex:none}
 footer{padding:40px 0 104px;color:var(--mu);font-size:.9rem;border-top:1px solid var(--ln)}
 dialog{width:min(1100px,94vw);height:min(760px,88vh);padding:0;border:1px solid var(--ln);border-radius:16px;background:var(--bg);color:var(--tx);overflow:hidden}
 dialog::backdrop{background:rgba(0,0,0,.7)}dialog .bar{display:flex;align-items:center;gap:12px;padding:10px 12px 10px 20px;border-bottom:1px solid var(--ln)}
@@ -195,7 +195,7 @@ a.ab-do-l:hover{border-color:var(--xp)!important}
 <h1>Zansumi</h1>
 <p class="lead">Creador de contenido y desarrollador de servidores y eventos de Minecraft. Fundador de <img class="lg" src="assets/avatars/lg-team-lmc.webp" alt="">Team LMC y <img class="lg" src="assets/avatars/lg-lmc-studios.webp" alt="">LMC Studios.</p>
 <div class="row"><a class="btn p" href="/proyectos/" data-go="proyectos">Ver proyectos</a><a class="btn" href="/contenido/" data-go="contenido">Ver streams</a></div>
-<div class="aff"><span>Afiliado a</span><a href="https://nopi.ng/zansumi" target="_blank" rel="noopener"><img src="assets/avatars/noping.webp" alt="">NoPing</a><a href="https://www.twitch.tv/zansumi" target="_blank" rel="noopener"><img src="assets/avatars/twicht%20logo.png" alt="">Twitch</a></div>
+<div class="aff"><span>Afiliado a</span><a href="https://nopi.ng/zansumi" target="_blank" rel="noopener"><img src="assets/avatars/noping.webp" alt="">NoPing</a><a href="https://takeclipz.com" target="_blank" rel="noopener"><img src="assets/avatars/takeclipz.webp" alt="">TakeClipz</a><a href="https://www.twitch.tv/zansumi" target="_blank" rel="noopener"><img src="assets/avatars/twicht%20logo.png" alt="">Twitch</a></div>
 <div class="soc" id="soc"></div>
 <div class="stats"><div><b>1.2K+</b><span>en YouTube</span></div><div><b>490+</b><span>en Twitch</span></div><div><b>140+</b><span>en Kick</span></div></div>
 <h3 style="margin-top:72px">Mis amigos</h3><p class="mu" style="margin-top:6px">Creadores que sigo y recomiendo.</p>
@@ -212,7 +212,7 @@ a.ab-do-l:hover{border-color:var(--xp)!important}
 <p>En septiembre de 2024 fundé <img class="lg" src="assets/avatars/lg-team-lmc.webp" alt="">Team LMC, un equipo de semi esports hecho por creadores de contenido, para creadores de contenido, con la idea de que crecer juntos es la mejor forma de crecer. En noviembre de 2025 fundé <img class="lg" src="assets/avatars/lg-lmc-studios.webp" alt="">LMC Studios, el estudio desde el que armo los eventos y servidores de Minecraft.</p>
 <p>Lo que sigue es hacer crecer el estudio y la comunidad, y seguir mejorando con cada video y cada directo.</p>
 </div>
-<aside class="ab-facts"><div><span>Soy de</span><b>México</b></div><div><span>En YouTube</span><b>Desde 2020</b></div><div><span>En Twitch</span><b>4 años</b></div><div><span>Juego principal</span><b>Minecraft</b></div><div><span>Fundador de</span><b><img class="lg" src="assets/avatars/lg-team-lmc.webp" alt="">Team LMC y <img class="lg" src="assets/avatars/lg-lmc-studios.webp" alt="">LMC Studios</b></div><div><span>Patrocina</span><b>NoPing</b></div></aside>
+<aside class="ab-facts"><div><span>Soy de</span><b>México</b></div><div><span>En YouTube</span><b>Desde 2020</b></div><div><span>En Twitch</span><b>4 años</b></div><div><span>Juego principal</span><b>Minecraft</b></div><div><span>Fundador de</span><b><img class="lg" src="assets/avatars/lg-team-lmc.webp" alt="">Team LMC y <img class="lg" src="assets/avatars/lg-lmc-studios.webp" alt="">LMC Studios</b></div><div><span>Patrocinan</span><b>NoPing y TakeClipz</b></div></aside>
 </div>
 <h2 class="ab-h">Qué hago</h2>
 <div class="ab-do">
@@ -229,6 +229,7 @@ a.ab-do-l:hover{border-color:var(--xp)!important}
 <li><b>Sep 2024</b><div><h3><img class="lg" src="assets/avatars/lg-team-lmc.webp" alt="">Fundo Team LMC</h3><p>Un equipo de semi esports creado por creadores de contenido, para creadores de contenido.</p></div></li>
 <li><b>Nov 2025</b><div><h3><img class="lg" src="assets/avatars/lg-lmc-studios.webp" alt="">Fundo LMC Studios</h3><p>El estudio desde el que armo eventos y servidores de Minecraft.</p></div></li>
 <li><b>Nov 2026</b><div><h3>NoPing patrocina el canal</h3><p>Mejor ping y más FPS para mis directos.</p></div></li>
+<li><b>Dic 2026</b><div><h3>TakeClipz se une como sponsor</h3><p>Para convertir mis mejores jugadas en clips listos para Shorts, Reels y TikTok.</p></div></li>
 <li><b>Dic 2026</b><div><h3>Nace mi canal de VODs</h3><p>Creo <a href="https://www.youtube.com/@ZansumiVods" target="_blank" rel="noopener">@ZansumiVods</a> para guardar mis directos de Twitch y que no se borren.</p></div></li>
 </ol>
 <h2 class="ab-h">Lo último en el canal</h2>
@@ -245,6 +246,7 @@ a.ab-do-l:hover{border-color:var(--xp)!important}
 <a class="card ab-do-l" href="https://lmcstudios.art" target="_blank" rel="noopener"><img class="lgb" src="assets/avatars/lg-lmc-studios.webp" alt=""><small>Fundador</small><h3>LMC Studios</h3><p>Estudio de Minecraft: eventos, servidores, plugins y mods.</p></a>
 </div>
 <a class="sp" href="https://nopi.ng/zansumi" target="_blank" rel="noopener"><video src="assets/nping.webm#t=0.1" muted loop playsinline preload="metadata"></video><div><small class="mu">Sponsor del canal</small><h3>NoPing</h3><span class="mu">Mejor ping y más FPS en Valorant, Minecraft y Fortnite.</span></div></a>
+<a class="sp" href="https://takeclipz.com" target="_blank" rel="noopener"><img class="sp-ic" src="assets/avatars/takeclipz.webp" alt="TakeClipz"><div><small class="mu">Sponsor del canal</small><h3>TakeClipz</h3><span class="mu">Encuentra highlights, agrega subtítulos automáticos y exporta en MP4. De Twitch a Shorts, Reels y TikTok sin complicarte.</span></div></a>
 <div class="ab-cta"><strong>¿Hacemos algo juntos?</strong><div class="row"><a class="btn p" href="/contacto/" data-go="contacto">Trabajemos</a><a class="btn" href="/proyectos/" data-go="proyectos">Ver proyectos</a></div></div>
 </div></section>
 <section id="proyectos" data-pg="proyectos" hidden><div class="w">
